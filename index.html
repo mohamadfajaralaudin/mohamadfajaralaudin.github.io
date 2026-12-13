@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamad Fajar A'la Udin | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Pola Kontur Topografi Gelap (About) */
+    .topo-dark {
+      background-color: #0b0f17;
+      background-image: url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%231e293b' stroke-width='1.2' opacity='0.55'%3E%3Cpath d='M-50 120 C 120 40, 220 220, 380 140 S 560 40, 660 130'/%3E%3Cpath d='M-50 200 C 140 110, 240 290, 400 210 S 550 110, 660 200'/%3E%3Cpath d='M-50 280 C 110 210, 260 360, 420 280 S 570 190, 660 270'/%3E%3Cpath d='M-50 370 C 150 290, 230 450, 390 370 S 540 280, 660 360'/%3E%3Cpath d='M-50 460 C 130 390, 270 530, 430 450 S 560 370, 660 450'/%3E%3Cpath d='M-50 540 C 160 480, 250 600, 410 530 S 550 460, 660 540'/%3E%3Cellipse cx='450' cy='150' rx='95' ry='55' transform='rotate(-15 450 150)'/%3E%3Cellipse cx='450' cy='150' rx='55' ry='30' transform='rotate(-15 450 150)'/%3E%3Cellipse cx='160' cy='430' rx='110' ry='60' transform='rotate(12 160 430)'/%3E%3Cellipse cx='160' cy='430' rx='60' ry='32' transform='rotate(12 160 430)'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Pola Kontur Topografi Terang (Portfolio & Contact) */
+    .topo-light {
+      background-color: #f8fafc;
+      background-image: url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23cbd5e1' stroke-width='1.2' opacity='0.65'%3E%3Cpath d='M-50 120 C 120 40, 220 220, 380 140 S 560 40, 660 130'/%3E%3Cpath d='M-50 200 C 140 110, 240 290, 400 210 S 550 110, 660 200'/%3E%3Cpath d='M-50 280 C 110 210, 260 360, 420 280 S 570 190, 660 270'/%3E%3Cpath d='M-50 370 C 150 290, 230 450, 390 370 S 540 280, 660 360'/%3E%3Cpath d='M-50 460 C 130 390, 270 530, 430 450 S 560 370, 660 450'/%3E%3Cellipse cx='450' cy='150' rx='95' ry='55' transform='rotate(-15 450 150)'/%3E%3Cellipse cx='450' cy='150' rx='55' ry='30' transform='rotate(-15 450 150)'/%3E%3Cellipse cx='160' cy='430' rx='110' ry='60' transform='rotate(12 160 430)'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    /* Gradasi Halus Foto Profil ke Latar Gelap */
+    .portrait-fade {
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 72%, rgba(0,0,0,0) 100%);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 72%, rgba(0,0,0,0) 100%);
+    }
+
+    /* Efek Hover Kartu Folder 3D */
+    .folder-card .doc-left {
+      transform: translate(-50%, 14px) rotate(-6deg);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .folder-card .doc-right {
+      transform: translate(-50%, 18px) rotate(6deg);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .folder-card:hover .doc-left {
+      transform: translate(-62%, -18px) rotate(-10deg);
+    }
+    .folder-card:hover .doc-right {
+      transform: translate(-38%, -22px) rotate(10deg);
+    }
+
+    /* Animasi Ikon Maskot Kecil di Navbar */
+    @keyframes floatBot {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    .nav-mascot {
+      animation: floatBot 2.6s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-[#0b0f17] text-slate-100 antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- FLOATING NAVBAR -->
+  <header class="fixed top-5 left-1/2 -translate-x-1/2 z-50 w-max max-w-[94vw]">
+    <nav id="floatingNav" class="flex items-center gap-1 sm:gap-2 px-2.5 py-2 rounded-full border backdrop-blur-md transition-all duration-300 bg-slate-900/75 border-white/15 text-slate-200 shadow-2xl">
+      <a href="#home" data-nav="home" class="nav-link relative px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 bg-blue-600 text-white">
+        <span class="nav-mascot absolute -top-5 left-1/2 -translate-x-1/2 w-6 h-5 rounded-full bg-white text-slate-900 shadow-md flex items-center justify-center text-[10px] font-black border border-slate-200">••</span>
+        Home
+      </a>
+      <a href="#about" data-nav="about" class="nav-link relative px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 hover:text-blue-400">
+        About
+      </a>
+      <a href="#portfolio" data-nav="portfolio" class="nav-link relative px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 hover:text-blue-400">
+        Portfolio
+      </a>
+      <a href="#contact" data-nav="contact" class="nav-link relative px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 hover:text-blue-400">
+        Contact
+      </a>
+    </nav>
+  </header>
+
+  <!-- 1. HERO SECTION (HOME) -->
+  <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div id="heroBg" class="absolute inset-0 bg-cover bg-center scale-105 transition-transform duration-300"
+         style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80');">
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-slate-900/45 to-[#0b0f17]"></div>
+
+    <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+      <p class="text-xs sm:text-sm uppercase tracking-[0.28em] text-blue-300 font-semibold mb-4">
+        Mohamad Fajar A'la Udin · S1 Teknik Informatika
+      </p>
+      <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white leading-[1.08] drop-shadow-lg">
+        WELCOME TO MY<br />PORTFOLIO
+      </h1>
+      <p class="mt-5 text-sm sm:text-base text-slate-200/90 max-w-xl mx-auto font-medium">
+        Software Development · Machine Learning · Computer Vision
+      </p>
+      <div class="mt-8 flex justify-center">
+        <a href="#about" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-slate-300 hover:text-white transition">
+          <span>Scroll Down</span>
+          <svg class="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT ME SECTION (DARK TOPOGRAPHY) -->
+  <section id="about" class="topo-dark py-24 sm:py-28 px-6 border-t border-white/5">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-center text-white tracking-tight mb-16">
+        About Me
+      </h2>
+
+      <!-- 3-Column Bio + Portrait -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left: Name & Ringkasan -->
+        <div class="lg:col-span-4 text-center lg:text-left">
+          <p class="text-2xl sm:text-3xl font-bold text-blue-500">Hi, I'm</p>
+          <h3 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight mt-1">
+            Mohamad Fajar<br />A'la Udin
+          </h3>
+          <div class="mt-6 flex flex-wrap justify-center lg:justify-start gap-3">
+            <a href="#contact"
+               class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold shadow-lg shadow-blue-600/25 transition">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              <span>Kualifikasi & Kontak</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Center: Portrait Image (foto-profil.jpeg) -->
+        <div class="lg:col-span-4 flex justify-center">
+          <div class="relative w-60 sm:w-64 h-80 sm:h-88 flex items-end justify-center">
+            <div class="absolute inset-x-4 bottom-6 h-56 rounded-full bg-blue-600/25 blur-3xl"></div>
+            <img src="foto-profil.jpeg"
+                 onerror="this.src='https://ui-avatars.com/api/?name=Mohamad+Fajar&background=1e293b&color=60a5fa&size=400&bold=true';"
+                 alt="Mohamad Fajar A'la Udin"
+                 class="relative z-10 w-full h-full object-cover object-top rounded-2xl border border-white/10 shadow-2xl portrait-fade" />
+          </div>
+        </div>
+
+        <!-- Right: Summary & View Projects -->
+        <div class="lg:col-span-4 text-center lg:text-left">
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Lulusan <strong class="text-white">S1 Teknik Informatika Universitas Nusantara PGRI Kediri</strong> (IPK 3,64) dengan fokus pada pengembangan aplikasi berbasis web, Machine Learning, dan Computer Vision. Berpengalaman membangun sistem deteksi multi-objek menggunakan <strong class="text-white">MobileNetV2</strong> serta memublikasikan penelitian klasifikasi citra <strong class="text-white">ResNet50</strong> pada Seminar Nasional INOTEK 2026.
+          </p>
+          <div class="mt-6 flex justify-center lg:justify-start">
+            <a href="#portfolio"
+               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold shadow-lg shadow-blue-600/25 transition">
+              <span>› View Projects</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education & Experience Timeline -->
+      <div class="mt-24 grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Education -->
+        <div>
+          <h4 class="text-xl font-bold text-white mb-8">Education</h4>
+          <div class="relative pl-10 space-y-8 before:content-[''] before:absolute before:left-[15px] before:top-2 before:bottom-2 before:w-[1.5px] before:bg-slate-800">
+            <div class="relative">
+              <span class="absolute -left-10 top-0.5 w-8 h-8 rounded-full bg-slate-900 border border-slate-700 text-xs font-bold text-white flex items-center justify-center">1</span>
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h5 class="font-bold text-white text-base">Universitas Nusantara PGRI Kediri</h5>
+                  <p class="text-sm font-semibold text-slate-200 mt-0.5">S1 – Teknik Informatika (IPK 3,64 / 4,00)</p>
+                  <p class="text-xs text-slate-400 mt-1">Fakultas Teknik dan Ilmu Komputer · Lulus 28 Agustus 2026</p>
+                </div>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300">2022 – 2026</span>
+              </div>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-10 top-0.5 w-8 h-8 rounded-full bg-slate-900 border border-slate-700 text-xs font-bold text-white flex items-center justify-center">2</span>
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h5 class="font-bold text-white text-base">Madrasah Mu'allimin Hasyim Asy'ari</h5>
+                  <p class="text-sm font-semibold text-slate-200 mt-0.5">Muadalah Ulya (Setingkat SMA/MA)</p>
+                  <p class="text-xs text-slate-400 mt-1">Pesantren Tebuireng, Jombang · Bidang Keagamaan</p>
+                </div>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300">2019 – 2022</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience -->
+        <div>
+          <h4 class="text-xl font-bold text-white mb-8">Experience & Publications</h4>
+          <div class="relative pl-10 space-y-8 before:content-[''] before:absolute before:left-[15px] before:top-2 before:bottom-2 before:w-[1.5px] before:bg-slate-800">
+            <div class="relative">
+              <span class="absolute -left-10 top-0.5 w-8 h-8 rounded-full bg-slate-900 border border-slate-700 text-xs font-bold text-white flex items-center justify-center">1</span>
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h5 class="font-bold text-white text-base">Seminar Nasional INOTEK ke-X</h5>
+                  <p class="text-sm font-semibold text-slate-200 mt-0.5">Pemakalah Karya Ilmiah (Paper #76)</p>
+                  <p class="text-xs text-slate-400 mt-1">FTIK UNP Kediri · <span class="text-blue-400">Publikasi Riset ResNet50</span></p>
+                </div>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300">2026</span>
+              </div>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-10 top-0.5 w-8 h-8 rounded-full bg-slate-900 border border-slate-700 text-xs font-bold text-white flex items-center justify-center">2</span>
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h5 class="font-bold text-white text-base">Kelompok Penyelenggara Pemungutan Suara (KPPS)</h5>
+                  <p class="text-sm font-semibold text-slate-200 mt-0.5">Anggota KPPS – Pemilu Presiden & Pilkada Bupati 2024</p>
+                  <p class="text-xs text-slate-400 mt-1">Desa Srikaton, Kec. Papar, Kab. Kediri · <span class="text-slate-300">Penugasan Resmi</span></p>
+                </div>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300">2024</span>
+              </div>
+            </div>
+
+            <div class="relative">
+              <span class="absolute -left-10 top-0.5 w-8 h-8 rounded-full bg-slate-900 border border-slate-700 text-xs font-bold text-white flex items-center justify-center">3</span>
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h5 class="font-bold text-white text-base">Petugas Pemutakhiran Data Pemilih (Pantarlih)</h5>
+                  <p class="text-sm font-semibold text-slate-200 mt-0.5">Petugas Pantarlih – Pemilu Presiden & Pilkada Bupati 2024</p>
+                  <p class="text-xs text-slate-400 mt-1">Desa Srikaton, Kec. Papar, Kab. Kediri · <span class="text-slate-300">Verifikasi & Coklit Data</span></p>
+                </div>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300">2024</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Interactive Folder Cards -->
+      <div class="mt-24 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Folder 1: Projects -->
+        <button onclick="openPortfolioTab('projects')" class="folder-card group relative pt-14 text-left focus:outline-none">
+          <img src="skripsi-5.png" onerror="this.style.display='none'" alt="Preview Skripsi"
+               class="doc-left absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
+          <img src="Training & Validation Accuracy-Resnet50.png" onerror="this.style.display='none'" alt="Preview ResNet50"
+               class="doc-right absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
+          <div class="relative z-10 rounded-2xl bg-gradient-to-b from-slate-800/95 to-slate-900/95 border border-white/10 p-6 shadow-2xl backdrop-blur-md group-hover:border-blue-500/40 transition">
+            <div class="w-20 h-3 rounded-t-lg bg-slate-700/80 -mt-9 mb-5"></div>
+            <div class="flex items-end justify-between">
+              <div>
+                <p class="text-3xl font-extrabold text-white">2</p>
+                <p class="text-sm font-medium text-slate-300 mt-0.5">Projects</p>
+              </div>
+              <span class="w-9 h-9 rounded-full bg-white/5 group-hover:bg-blue-600 text-slate-300 group-hover:text-white flex items-center justify-center text-xs font-bold transition">•••</span>
+            </div>
+          </div>
+        </button>
+
+        <!-- Folder 2: Certificates -->
+        <button onclick="openPortfolioTab('certificates')" class="folder-card group relative pt-14 text-left focus:outline-none">
+          <img src="hasil analisis resnet50.png" onerror="this.style.display='none'" alt="Preview INOTEK"
+               class="doc-left absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
+          <img src="skripsi-2.png" onerror="this.style.display='none'" alt="Preview Sistem"
+               class="doc-right absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
+          <div class="relative z-10 rounded-2xl bg-gradient-to-b from-slate-800/95 to-slate-900/95 border border-white/10 p-6 shadow-2xl backdrop-blur-md group-hover:border-blue-500/40 transition">
+            <div class="w-20 h-3 rounded-t-lg bg-slate-700/80 -mt-9 mb-5"></div>
+            <div class="flex items-end justify-between">
+              <div>
+                <p class="text-3xl font-extrabold text-white">4</p>
+                <p class="text-sm font-medium text-slate-300 mt-0.5">Certificates & Training</p>
+              </div>
+              <span class="w-9 h-9 rounded-full bg-white/5 group-hover:bg-blue-600 text-slate-300 group-hover:text-white flex items-center justify-center text-xs font-bold transition">•••</span>
+            </div>
+          </div>
+        </button>
+
+        <!-- Folder 3: Publications -->
+        <button onclick="openPortfolioTab('publications')" class="folder-card group relative pt-14 text-left focus:outline-none">
+          <img src="confusion matrix - Resnet50.png" onerror="this.style.display='none'" alt="Confusion Matrix"
+               class="doc-left absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
+          <img src="hasil analisis resnet50.png" onerror="this.style.display='none'" alt="Paper INOTEK"
+               class="doc-right absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
+          <div class="relative z-10 rounded-2xl bg-gradient-to-b from-slate-800/95 to-slate-900/95 border border-white/10 p-6 shadow-2xl backdrop-blur-md group-hover:border-blue-500/40 transition">
+            <div class="w-20 h-3 rounded-t-lg bg-slate-700/80 -mt-9 mb-5"></div>
+            <div class="flex items-end justify-between">
+              <div>
+                <p class="text-3xl font-extrabold text-white">1</p>
+                <p class="text-sm font-medium text-slate-300 mt-0.5">Publication</p>
+              </div>
+              <span class="w-9 h-9 rounded-full bg-white/5 group-hover:bg-blue-600 text-slate-300 group-hover:text-white flex items-center justify-center text-xs font-bold transition">•••</span>
+            </div>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. PORTFOLIO SECTION (LIGHT TOPOGRAPHY) -->
+  <section id="portfolio" data-theme="light" class="topo-light text-slate-900 py-24 sm:py-28 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl sm:text-6xl font-extrabold text-center tracking-tight text-slate-900">
+        PORTFOLIO
+      </h2>
+
+      <!-- Tab Switcher -->
+      <div class="mt-10 flex justify-center">
+        <div class="inline-flex items-center p-1.5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+          <button onclick="switchTab('projects')" id="tab-projects"
+                  class="tab-btn flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition bg-blue-600 text-white shadow">
+            <span>&lt;/&gt; Projects</span>
+          </button>
+          <button onclick="switchTab('certificates')" id="tab-certificates"
+                  class="tab-btn flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition text-slate-600 hover:text-slate-900">
+            <span>Certificates</span>
+          </button>
+          <button onclick="switchTab('publications')" id="tab-publications"
+                  class="tab-btn flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition text-slate-600 hover:text-slate-900">
+            <span>Publications</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- TAB 1: PROJECTS -->
+      <div id="panel-projects" class="tab-panel mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Project 1: Skripsi MobileNetV2 -->
+        <article class="bg-white rounded-2xl border border-slate-200/90 shadow-md hover:shadow-xl transition overflow-hidden flex flex-col">
+          <div class="h-60 bg-slate-100 overflow-hidden border-b border-slate-100">
+            <img src="skripsi-5.png"
+                 alt="Sistem Cerdas Deteksi Varietas Mangga Multi-Objek Berbasis Web"
+                 class="w-full h-full object-contain bg-slate-50 p-2 hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-blue-50 text-blue-700">MobileNetV2</span>
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-slate-100 text-slate-700">OpenCV</span>
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-slate-100 text-slate-700">Python & PHP</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-900 leading-snug">
+                Sistem Cerdas Deteksi Varietas Mangga Multi-Objek Berbasis Web
+              </h3>
+              <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+                Aplikasi web tugas akhir (Skripsi) untuk mendeteksi dan mengklasifikasikan beberapa buah mangga sekaligus dalam satu citra menggunakan segmentasi kontur OpenCV, MobileNetV2 Transfer Learning, dan Test-Time Augmentation (TTA).
+              </p>
+            </div>
+            <div class="mt-6 flex items-center justify-between pt-4 border-t border-slate-100">
+              <button onclick="openModal('modal-skripsi')"
+                      class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">
+                <span>Details & Screenshots (5)</span>
+                <span>›</span>
+              </button>
+              <a href="https://github.com/mohamadfajaralaudin/deteksi-varietas-mangga-mobilenetv2" target="_blank"
+                 class="text-xs font-bold text-slate-600 hover:text-blue-600 transition">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Penelitian ResNet50 -->
+        <article class="bg-white rounded-2xl border border-slate-200/90 shadow-md hover:shadow-xl transition overflow-hidden flex flex-col">
+          <div class="h-60 bg-slate-100 overflow-hidden border-b border-slate-100">
+            <img src="Training & Validation Accuracy-Resnet50.png"
+                 alt="Analisis Kinerja Arsitektur ResNet50"
+                 class="w-full h-full object-contain bg-white p-2 hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-emerald-50 text-emerald-700">Test Accuracy 93,64%</span>
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-blue-50 text-blue-700">ResNet50</span>
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-slate-100 text-slate-700">TensorFlow/Keras</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-900 leading-snug">
+                Analisis Kinerja Arsitektur ResNet50 untuk Klasifikasi Varietas Mangga
+              </h3>
+              <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+                Eksperimen klasifikasi citra digital pada 2.220 citra mangga (Gadung, Manalagi, Podang) menggunakan ResNet50 berbobot ImageNet, regularisasi L2, Dropout, dan EarlyStopping dengan akurasi pengujian 93,64%.
+              </p>
+            </div>
+            <div class="mt-6 flex items-center justify-between pt-4 border-t border-slate-100">
+              <button onclick="openModal('modal-resnet')"
+                      class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">
+                <span>Details & Metrics (4)</span>
+                <span>›</span>
+              </button>
+              <a href="https://github.com/mohamadfajaralaudin/klasifikasi-mangga-resnet50" target="_blank"
+                 class="text-xs font-bold text-slate-600 hover:text-blue-600 transition">
+                GitHub Repo ↗
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- TAB 2: CERTIFICATES & TRAINING -->
+      <div id="panel-certificates" class="tab-panel hidden mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-5 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">2026 · FTIK UNP Kediri</span>
+            <h4 class="font-extrabold text-base text-slate-900 mt-3">Pemakalah Seminar Nasional INOTEK ke-X</h4>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">Presenter karya ilmiah Paper #76 mengenai analisis kinerja arsitektur ResNet50 untuk klasifikasi citra digital.</p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-semibold text-slate-500">Paper #76</span>
+            <span class="text-[11px] font-bold text-emerald-600">Verified</span>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-5 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">Nov 2025 · Trust Training Partners</span>
+            <h4 class="font-extrabold text-base text-slate-900 mt-3">Applied Microsoft Office (ACTION)</h4>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">Sertifikasi kompetensi penggunaan Microsoft Word, Microsoft Excel, dan Microsoft PowerPoint untuk administrasi dan pengolahan data.</p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-semibold text-slate-500">Office Productivity</span>
+            <span class="text-[11px] font-bold text-emerald-600">Certified</span>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-5 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">Jun 2024 · UNP Kediri</span>
+            <h4 class="font-extrabold text-base text-slate-900 mt-3">Seminar Nasional K3 Industri</h4>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">Manajemen Budaya Keselamatan dan Kesehatan Kerja (K3) untuk Optimalisasi Kinerja dan Produktivitas Masyarakat Industri.</p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-semibold text-slate-500">Industrial Safety</span>
+            <span class="text-[11px] font-bold text-emerald-600">Completed</span>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-5 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">Des 2024 · UNP Kediri</span>
+            <h4 class="font-extrabold text-base text-slate-900 mt-3">Kuliah Tamu Machine Learning</h4>
+            <p class="text-xs text-slate-600 mt-2 leading-relaxed">Pelatihan dan wawasan penerapan algoritma Machine Learning dalam pengolahan data dan sistem cerdas di era digital.</p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] font-semibold text-slate-500">AI & Data</span>
+            <span class="text-[11px] font-bold text-emerald-600">Completed</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: PUBLICATIONS -->
+      <div id="panel-publications" class="tab-panel hidden mt-12">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-8 max-w-4xl mx-auto">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <span class="px-3 py-1 rounded-full bg-blue-600 text-white text-xs font-bold">Prosiding SEMNAS INOTEK 2026</span>
+            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">Vol. 10 · Paper #76</span>
+            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">ISSN: 2580-3336 / 2549-7952</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 leading-snug">
+            Analisis Kinerja Arsitektur ResNet50 untuk Klasifikasi Varietas Mangga Berbasis Citra Digital
+          </h3>
+          <p class="text-sm text-slate-600 mt-2">
+            <strong>Penulis:</strong> Mohamad Fajar A'la Udin, Daniel Swanjaya, Resty Wulanningrum (Teknik Informatika, Universitas Nusantara PGRI Kediri)
+          </p>
+          <div class="mt-4 rounded-xl overflow-hidden border border-slate-200">
+            <img src="hasil analisis resnet50.png" alt="Bukti Publikasi Prosiding INOTEK 2026" class="w-full object-contain bg-slate-50" />
+          </div>
+          <p class="text-sm text-slate-700 mt-4 leading-relaxed">
+            <strong>Abstrak Singkat:</strong> Penelitian ini menerapkan pendekatan <em>transfer learning</em> menggunakan arsitektur ResNet50 berbobot awal ImageNet pada 2.220 citra mangga yang terbagi ke dalam tiga kelas (GADUNG, MANALAGI, PODANG). Dengan kombinasi augmentasi data, Batch Normalization, Dropout (0,5), regularisasi L2, dan EarlyStopping, model mencapai <strong>akurasi pengujian (Test Accuracy) sebesar 93,64%</strong>.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="https://proceeding.unpkediri.ac.id/index.php/inotek/" target="_blank"
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">
+              <span>Buka Halaman Prosiding INOTEK ↗</span>
+            </a>
+            <a href="https://github.com/mohamadfajaralaudin/klasifikasi-mangga-resnet50" target="_blank"
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition">
+              <span>Lihat Kode di GitHub ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CONTACT & COMPETENCIES SECTION (LIGHT TOPOGRAPHY) -->
+  <section id="contact" data-theme="light" class="topo-light text-slate-900 py-20 px-6 border-t border-slate-200/80">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+      <!-- Left Column: Hubungi Form + Find Me -->
+      <div class="lg:col-span-5 space-y-6">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-7">
+          <h3 class="text-2xl font-extrabold text-slate-900">Hubungi</h3>
+          <p class="text-sm text-slate-500 mt-1">Ada yang mau didiskusikan? Langsung kirim pesan saja.</p>
+
+          <form onsubmit="sendEmail(event)" class="mt-5 space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1.5">Nama Anda</label>
+              <input id="senderName" type="text" required placeholder="Nama Anda"
+                     class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:outline-none focus:border-blue-500 focus:bg-white transition" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1.5">Email Anda</label>
+              <input id="senderEmail" type="email" required placeholder="Email Anda"
+                     class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:outline-none focus:border-blue-500 focus:bg-white transition" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1.5">Pesan Anda</label>
+              <textarea id="senderMessage" rows="3" required placeholder="Pesan Anda"
+                        class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-sm focus:outline-none focus:border-blue-500 focus:bg-white transition"></textarea>
+            </div>
+            <button type="submit"
+                    class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold shadow-md shadow-blue-600/20 transition">
+              Kirim Pesan
+            </button>
+          </form>
+        </div>
+
+        <!-- Find Me Links -->
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-7">
+          <h4 class="text-lg font-extrabold text-slate-900 mb-4">Find Me</h4>
+          <div class="space-y-3">
+            <a href="https://github.com/mohamadfajaralaudin" target="_blank"
+               class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:border-blue-500 hover:bg-blue-50/40 transition group">
+              <div class="flex items-center gap-3.5">
+                <span class="w-10 h-10 rounded-xl bg-slate-900 text-white font-bold text-xs flex items-center justify-center">GH</span>
+                <div>
+                  <p class="text-sm font-bold text-slate-900">GitHub</p>
+                  <p class="text-xs text-slate-500">@mohamadfajaralaudin</p>
+                </div>
+              </div>
+              <span class="text-slate-400 group-hover:text-blue-600 text-sm font-bold">↗</span>
+            </a>
+
+            <a href="https://www.linkedin.com" target="_blank"
+               class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:border-blue-500 hover:bg-blue-50/40 transition group">
+              <div class="flex items-center gap-3.5">
+                <span class="w-10 h-10 rounded-xl bg-blue-600 text-white font-bold text-xs flex items-center justify-center">in</span>
+                <div>
+                  <p class="text-sm font-bold text-slate-900">Let's Connect</p>
+                  <p class="text-xs text-slate-500">on LinkedIn</p>
+                </div>
+              </div>
+              <span class="text-slate-400 group-hover:text-blue-600 text-sm font-bold">↗</span>
+            </a>
+
+            <a href="mailto:mohamadfajaralaudin@gmail.com"
+               class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:border-blue-500 hover:bg-blue-50/40 transition group">
+              <div class="flex items-center gap-3.5">
+                <span class="w-10 h-10 rounded-xl bg-rose-600 text-white font-bold text-xs flex items-center justify-center">@</span>
+                <div>
+                  <p class="text-sm font-bold text-slate-900">Email</p>
+                  <p class="text-xs text-slate-500">mohamadfajaralaudin@gmail.com</p>
+                </div>
+              </div>
+              <span class="text-slate-400 group-hover:text-blue-600 text-sm font-bold">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Technical Stack & Work Readiness -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-8">
+          <h3 class="text-xl font-extrabold text-slate-900">Keterampilan Teknis</h3>
+          <p class="text-sm text-slate-500 mt-1">Teknologi dan perangkat lunak yang digunakan dalam proyek akademik dan pengembangan sistem.</p>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
+              <p class="text-xs font-bold uppercase tracking-wider text-blue-600">Bahasa Pemrograman & Database</p>
+              <div class="mt-3 flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">Python</span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">PHP</span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">MySQL</span>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
+              <p class="text-xs font-bold uppercase tracking-wider text-blue-600">Machine Learning & Computer Vision</p>
+              <div class="mt-3 flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">TensorFlow / Keras</span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">OpenCV</span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">MobileNetV2</span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">ResNet50</span>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
+              <p class="text-xs font-bold uppercase tracking-wider text-blue-600">Web & Mikrokontroler</p>
+              <div class="mt-3 flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">HTML5 & CSS3</span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">Bootstrap</span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">Arduino IDE</span>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
+              <p class="text-xs font-bold uppercase tracking-wider text-blue-600">Produktivitas & Dokumentasi</p>
+              <div class="mt-3 flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">Microsoft Word</span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">Microsoft Excel</span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">PowerPoint</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-8">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <h3 class="text-xl font-extrabold text-slate-900">Ringkasan Kualifikasi</h3>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              Open to Work · Fresh Graduate
+            </span>
+          </div>
+          <ul class="mt-5 space-y-3 text-sm text-slate-700">
+            <li class="flex items-start gap-2.5">
+              <span class="text-blue-600 font-bold">✓</span>
+              <span><strong>Pendidikan:</strong> S1 Teknik Informatika, Universitas Nusantara PGRI Kediri (Lulus 28 Agustus 2026 · IPK 3,64/4,00).</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-blue-600 font-bold">✓</span>
+              <span><strong>Rekam Jejak Akademik:</strong> Pemakalah Seminar Nasional INOTEK 2026 (Paper #76) dan pengembang aplikasi web deteksi multi-objek berbasis MobileNetV2.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-blue-600 font-bold">✓</span>
+              <span><strong>Kesiapan Penempatan:</strong> Bersedia bekerja dan ditempatkan di seluruh wilayah operasional perusahaan, termasuk area pertambangan di Papua.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="max-w-6xl mx-auto mt-16 pt-8 border-t border-slate-200 text-center text-xs text-slate-500">
+      © 2026 Mohamad Fajar A'la Udin. All Rights Reserved.
+    </footer>
+  </section>
+
+  <!-- MODAL DETAIL: SKRIPSI MOBILENETV2 (5 GAMBAR) -->
+  <div id="modal-skripsi" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+    <div class="bg-white text-slate-900 rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <h3 class="text-xl font-extrabold">Sistem Cerdas Deteksi Varietas Mangga Multi-Objek Berbasis Web</h3>
+        <button onclick="closeModal('modal-skripsi')" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 font-bold text-slate-700">✕</button>
+      </div>
+      <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <img src="skripsi-1.png" alt="Antarmuka Web Unggah" class="rounded-xl border border-slate-200 w-full h-44 object-contain bg-slate-50 p-1" />
+        <img src="skripsi-2.png" alt="Hasil Deteksi Web 2" class="rounded-xl border border-slate-200 w-full h-44 object-contain bg-slate-50 p-1" />
+        <img src="skripsi-3.jpeg" alt="Citra Uji Multi-Objek" class="rounded-xl border border-slate-200 w-full h-44 object-contain bg-slate-50 p-1" />
+        <img src="skripsi-4.png" alt="Hasil Bounding Box Deteksi" class="rounded-xl border border-slate-200 w-full h-44 object-contain bg-slate-50 p-1" />
+        <img src="skripsi-5.png" alt="Tampilan Lengkap Hasil Klasifikasi" class="rounded-xl border border-slate-200 w-full h-44 object-contain bg-slate-50 p-1 sm:col-span-2 lg:col-span-2" />
+      </div>
+      <div class="mt-5 space-y-3 text-sm text-slate-700 leading-relaxed">
+        <p><strong>Deskripsi Sistem:</strong> Aplikasi berbasis web yang mengintegrasikan antarmuka <strong>PHP</strong> dengan mesin pemrosesan citra <strong>Python, OpenCV, dan TensorFlow/Keras</strong> untuk mendeteksi dan mengklasifikasikan lebih dari satu buah mangga dalam satu gambar secara otomatis.</p>
+        <p><strong>Alur Teknis:</strong></p>
+        <ul class="list-disc pl-5 space-y-1">
+          <li>Segmentasi objek menggunakan <em>Gaussian Blur</em>, <em>Otsu Thresholding</em>, dan operasi morfologi untuk menemukan kontur setiap buah.</li>
+          <li>Normalisasi setiap potongan objek (<em>smart resize patch</em> 224×224 piksel).</li>
+          <li>Klasifikasi 5 kelas (<strong>Apel, Gadung, Manalagi, Podang, Other</strong>) menggunakan <strong>MobileNetV2</strong> dengan evaluasi 7 variasi <em>Test-Time Augmentation (TTA)</em>.</li>
+        </ul>
+      </div>
+      <div class="mt-6 flex justify-end gap-3">
+        <a href="https://github.com/mohamadfajaralaudin/deteksi-varietas-mangga-mobilenetv2" target="_blank"
+           class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold">
+          Buka Kode di GitHub ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DETAIL: PENELITIAN RESNET50 (4 GAMBAR) -->
+  <div id="modal-resnet" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+    <div class="bg-white text-slate-900 rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <h3 class="text-xl font-extrabold">Analisis Kinerja Arsitektur ResNet50 untuk Klasifikasi Varietas Mangga</h3>
+        <button onclick="closeModal('modal-resnet')" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 font-bold text-slate-700">✕</button>
+      </div>
+      <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <img src="Training & Validation Accuracy-Resnet50.png" alt="Grafik Training & Validation Accuracy" class="rounded-xl border border-slate-200 w-full h-48 object-contain bg-white p-2" />
+        <img src="Training & Validation Loss-Resnet50.png" alt="Grafik Training & Validation Loss" class="rounded-xl border border-slate-200 w-full h-48 object-contain bg-white p-2" />
+        <img src="confusion matrix - Resnet50.png" alt="Confusion Matrix ResNet50" class="rounded-xl border border-slate-200 w-full h-48 object-contain bg-white p-2" />
+        <img src="hasil analisis resnet50.png" alt="Ringkasan Publikasi Analisis ResNet50" class="rounded-xl border border-slate-200 w-full h-48 object-contain bg-white p-2" />
+      </div>
+      <div class="mt-5 space-y-3 text-sm text-slate-700 leading-relaxed">
+        <p><strong>Dataset Penelitian:</strong> Total <strong>2.220 citra digital</strong> yang terbagi seimbang untuk 3 varietas (Gadung, Manalagi, Podang): 1.560 data <em>training</em>, 330 data <em>validation</em>, dan 330 data <em>testing</em>.</p>
+        <p><strong>Hasil Pengujian (Data Testing):</strong></p>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><strong>Test Accuracy:</strong> 93,64% (Test Loss: 0,4108).</li>
+          <li><strong>PODANG:</strong> Precision 1,00 · Recall 1,00 · F1-Score 1,00 (110/110 citra tepat).</li>
+          <li><strong>MANALAGI:</strong> Precision 0,87 · Recall 0,95 · F1-Score 0,91 (104/110 citra tepat).</li>
+          <li><strong>GADUNG:</strong> Precision 0,94 · Recall 0,86 · F1-Score 0,90 (95/110 citra tepat).</li>
+        </ul>
+      </div>
+      <div class="mt-6 flex justify-end gap-3">
+        <a href="https://github.com/mohamadfajaralaudin/klasifikasi-mangga-resnet50" target="_blank"
+           class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold">
+          Buka Kode di GitHub ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('panel-' + tabName).classList.remove('hidden');
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('bg-blue-600', 'text-white', 'shadow');
+        btn.classList.add('text-slate-600');
+      });
+      const activeBtn = document.getElementById('tab-' + tabName);
+      activeBtn.classList.add('bg-blue-600', 'text-white', 'shadow');
+      activeBtn.classList.remove('text-slate-600');
+    }
+
+    function openPortfolioTab(tabName) {
+      switchTab(tabName);
+      document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function openModal(id) {
+      const m = document.getElementById(id);
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeModal(id) {
+      const m = document.getElementById(id);
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function sendEmail(e) {
+      e.preventDefault();
+      const name = document.getElementById('senderName').value;
+      const email = document.getElementById('senderEmail').value;
+      const msg = document.getElementById('senderMessage').value;
+      const subject = encodeURIComponent(`Pesan Portofolio dari ${name}`);
+      const body = encodeURIComponent(`Nama: ${name}\nEmail: ${email}\n\nPesan:\n${msg}`);
+      window.location.href = `mailto:mohamadfajaralaudin@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    const nav = document.getElementById('floatingNav');
+    const sections = ['home', 'about', 'portfolio', 'contact'];
+    const mascotHTML = '<span class="nav-mascot absolute -top-5 left-1/2 -translate-x-1/2 w-6 h-5 rounded-full bg-white text-slate-900 shadow-md flex items-center justify-center text-[10px] font-black border border-slate-200">••</span>';
+
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      const portfolioTop = document.getElementById('portfolio').offsetTop - 80;
+
+      if (scrollY >= portfolioTop) {
+        nav.classList.remove('bg-slate-900/75', 'border-white/15', 'text-slate-200');
+        nav.classList.add('bg-white/90', 'border-slate-200', 'text-slate-700');
+      } else {
+        nav.classList.add('bg-slate-900/75', 'border-white/15', 'text-slate-200');
+        nav.classList.remove('bg-white/90', 'border-slate-200', 'text-slate-700');
+      }
+
+      let current = 'home';
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (scrollY >= el.offsetTop - 160) current = id;
+      });
+
+      document.querySelectorAll('.nav-link').forEach(link => {
+        const oldMascot = link.querySelector('.nav-mascot');
+        if (oldMascot) oldMascot.remove();
+        link.classList.remove('bg-blue-600', 'text-white');
+
+        if (link.dataset.nav === current) {
+          link.classList.add('bg-blue-600', 'text-white');
+          link.insertAdjacentHTML('afterbegin', mascotHTML);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
