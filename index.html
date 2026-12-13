@@ -23,13 +23,13 @@
     /* Pola Kontur Topografi Terang (Portfolio & Contact) */
     .topo-light {
       background-color: #f8fafc;
-      background-image: url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23cbd5e1' stroke-width='1.2' opacity='0.65'%3E%3Cpath d='M-50 120 C 120 40, 220 220, 380 140 S 560 40, 660 130'/%3E%3Cpath d='M-50 200 C 140 110, 240 290, 400 210 S 550 110, 660 200'/%3E%3Cpath d='M-50 280 C 110 210, 260 360, 420 280 S 570 190, 660 270'/%3E%3Cpath d='M-50 370 C 150 290, 230 450, 390 370 S 540 280, 660 360'/%3E%3Cpath d='M-50 460 C 130 390, 270 530, 430 450 S 560 370, 660 450'/%3E%3Cellipse cx='450' cy='150' rx='95' ry='55' transform='rotate(-15 450 150)'/%3E%3Cellipse cx='450' cy='150' rx='55' ry='30' transform='rotate(-15 450 150)'/%3E%3Cellipse cx='160' cy='430' rx='110' ry='60' transform='rotate(12 160 430)'/%3E%3C/g%3E%3C/svg%3E");
+      background-image: url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23cbd5e1' stroke-width='1.2' opacity='0.65'%3E%3Cpath d='M-50 120 C 120 40, 220 220, 380 140 S 560 40, 660 130'/%3E%3Cpath d='M-50 200 C 140 110, 240 290, 400 210 S 550 110, 660 200'/%3E%3Cpath d='M-50 280 C 110 210, 260 360, 420 280 S 570 190, 660 270'/%3E%3Cpath d='M-50 370 C 150 290, 230 450, 390 370 S 540 280, 660 360'/%3E%3Cpath d='M-50 460 C 130 390, 270 530, 430 450 S 560 370, 660 450'/%3E%3Cpath d='M-50 540 C 160 480, 250 600, 410 530 S 550 460, 660 540'/%3E%3Cellipse cx='450' cy='150' rx='95' ry='55' transform='rotate(-15 450 150)'/%3E%3Cellipse cx='450' cy='150' rx='55' ry='30' transform='rotate(-15 450 150)'/%3E%3Cellipse cx='160' cy='430' rx='110' ry='60' transform='rotate(12 160 430)'/%3E%3Cellipse cx='160' cy='430' rx='60' ry='32' transform='rotate(12 160 430)'/%3E%3C/g%3E%3C/svg%3E");
     }
 
     /* Gradasi Halus Foto Profil ke Latar Gelap */
     .portrait-fade {
-      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 72%, rgba(0,0,0,0) 100%);
-      mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 72%, rgba(0,0,0,0) 100%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 74%, rgba(0,0,0,0) 100%);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 74%, rgba(0,0,0,0) 100%);
     }
 
     /* Efek Hover Kartu Folder 3D */
@@ -79,31 +79,36 @@
     </nav>
   </header>
 
-  <!-- 1. HERO SECTION (HOME) -->
-  <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
-    <div id="heroBg" class="absolute inset-0 bg-cover bg-center scale-105 transition-transform duration-300"
-         style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80');">
-    </div>
-    <div class="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-slate-900/45 to-[#0b0f17]"></div>
+  <!-- 1. HERO SECTION -->
+  <section id="home" class="relative w-full min-h-screen flex flex-col items-center justify-between overflow-hidden pt-24 sm:pt-28 pb-10 px-6">
+    <!-- Foto Utama Layar Penuh (hero-belakang.jpeg) -->
+    <img src="hero-belakang.jpeg"
+         alt="Mohamad Fajar A'la Udin"
+         class="absolute inset-0 w-full h-full object-cover object-center" />
+    <!-- Pencahayaan halus di area langit atas agar teks terbaca tajam & gradasi bawah menyatu ke About -->
+    <div class="absolute inset-0 bg-gradient-to-b from-slate-950/55 via-transparent to-[#0b0f17]"></div>
 
-    <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
-      <p class="text-xs sm:text-sm uppercase tracking-[0.28em] text-blue-300 font-semibold mb-4">
+    <!-- Teks Utama di Area Langit Bagian Atas -->
+    <div class="relative z-10 text-center max-w-5xl mx-auto mt-2 sm:mt-4">
+      <p class="text-xs sm:text-sm uppercase tracking-[0.28em] text-blue-200 font-semibold mb-2.5 drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
         Mohamad Fajar A'la Udin · S1 Teknik Informatika
       </p>
-      <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white leading-[1.08] drop-shadow-lg">
+      <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white leading-[1.06] drop-shadow-[0_6px_24px_rgba(0,0,0,0.8)]">
         WELCOME TO MY<br />PORTFOLIO
       </h1>
-      <p class="mt-5 text-sm sm:text-base text-slate-200/90 max-w-xl mx-auto font-medium">
-        Software Development · Machine Learning · Computer Vision
+      <p class="mt-3 text-xs sm:text-base text-slate-100 max-w-xl mx-auto font-medium drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)]">
+        Web Development · Machine Learning · Computer Vision · Arduino
       </p>
-      <div class="mt-8 flex justify-center">
-        <a href="#about" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-slate-300 hover:text-white transition">
-          <span>Scroll Down</span>
-          <svg class="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
-          </svg>
-        </a>
-      </div>
+    </div>
+
+    <!-- Tombol Scroll Down di Bawah -->
+    <div class="relative z-10">
+      <a href="#about" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-950/60 border border-white/15 backdrop-blur-md text-xs font-semibold uppercase tracking-widest text-slate-200 hover:text-white hover:border-blue-400 transition">
+        <span>Scroll Down</span>
+        <svg class="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+      </a>
     </div>
   </section>
 
@@ -116,7 +121,7 @@
 
       <!-- 3-Column Bio + Portrait -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        <!-- Left: Name & Ringkasan -->
+        <!-- Left: Name & Kualifikasi -->
         <div class="lg:col-span-4 text-center lg:text-left">
           <p class="text-2xl sm:text-3xl font-bold text-blue-500">Hi, I'm</p>
           <h3 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight mt-1">
@@ -128,7 +133,7 @@
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
               </svg>
-              <span>Kualifikasi & Kontak</span>
+              <span>Kualifikasi &amp; Kontak</span>
             </a>
           </div>
         </div>
@@ -147,13 +152,49 @@
         <!-- Right: Summary & View Projects -->
         <div class="lg:col-span-4 text-center lg:text-left">
           <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
-            Lulusan <strong class="text-white">S1 Teknik Informatika Universitas Nusantara PGRI Kediri</strong> (IPK 3,64) dengan fokus pada pengembangan aplikasi berbasis web, Machine Learning, dan Computer Vision. Berpengalaman membangun sistem deteksi multi-objek menggunakan <strong class="text-white">MobileNetV2</strong> serta memublikasikan penelitian klasifikasi citra <strong class="text-white">ResNet50</strong> pada Seminar Nasional INOTEK 2026.
+            Lulusan <strong class="text-white">S1 Teknik Informatika Universitas Nusantara PGRI Kediri</strong> (IPK 3,64) dengan fokus pada pengembangan aplikasi web, Machine Learning, Computer Vision, dan sistem mikrokontroler (<strong class="text-white">Arduino Uno</strong>). Berpengalaman membangun sistem deteksi multi-objek <strong class="text-white">MobileNetV2</strong> serta memublikasikan penelitian <strong class="text-white">ResNet50</strong> pada Seminar Nasional INOTEK 2026.
           </p>
           <div class="mt-6 flex justify-center lg:justify-start">
             <a href="#portfolio"
                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold shadow-lg shadow-blue-600/25 transition">
               <span>› View Projects</span>
             </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Personal Moments Gallery (pribadi-1.jpeg & pribadi-2.jpeg) -->
+      <div class="mt-20">
+        <div class="flex items-center justify-between mb-6">
+          <div>
+            <h4 class="text-lg sm:text-xl font-bold text-white">Academic &amp; Graduation Moments</h4>
+            <p class="text-xs text-slate-400 mt-0.5">Dokumentasi kelulusan S1 Teknik Informatika, Universitas Nusantara PGRI Kediri (2026)</p>
+          </div>
+          <span class="hidden sm:inline-block text-xs text-slate-400">Klik foto untuk memperbesar</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div onclick="openLightbox('pribadi-1.jpeg', 'Momen Wisuda S1 Teknik Informatika – Universitas Nusantara PGRI Kediri (2026)')"
+               class="group cursor-pointer relative rounded-2xl overflow-hidden border border-white/10 bg-slate-900/70 shadow-xl">
+            <img src="pribadi-1.jpeg"
+                 alt="Wisuda S1 Teknik Informatika UNP Kediri"
+                 class="w-full h-80 sm:h-96 object-cover object-top group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/90 via-slate-950/50 to-transparent p-5">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-blue-600/90 text-[11px] font-bold text-white mb-1.5">Graduation 2026</span>
+              <p class="text-sm font-bold text-white">Wisuda Sarjana Teknik Informatika</p>
+              <p class="text-xs text-slate-300">Universitas Nusantara PGRI Kediri · IPK 3,64</p>
+            </div>
+          </div>
+
+          <div onclick="openLightbox('pribadi-2.jpeg', 'Potret Kelulusan Sarjana Teknik Informatika – UNP Kediri (2026)')"
+               class="group cursor-pointer relative rounded-2xl overflow-hidden border border-white/10 bg-slate-900/70 shadow-xl">
+            <img src="pribadi-2.jpeg"
+                 alt="Potret Kelulusan UNP Kediri"
+                 class="w-full h-80 sm:h-96 object-cover object-top group-hover:scale-105 transition duration-500" />
+            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/90 via-slate-950/50 to-transparent p-5">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-blue-600/90 text-[11px] font-bold text-white mb-1.5">Alumni FTIK UNP Kediri</span>
+              <p class="text-sm font-bold text-white">Fakultas Teknik dan Ilmu Komputer</p>
+              <p class="text-xs text-slate-300">Siap berkontribusi di bidang IT &amp; Rekayasa Sistem</p>
+            </div>
           </div>
         </div>
       </div>
@@ -190,9 +231,9 @@
           </div>
         </div>
 
-        <!-- Experience -->
+        <!-- Experience & Publications -->
         <div>
-          <h4 class="text-xl font-bold text-white mb-8">Experience & Publications</h4>
+          <h4 class="text-xl font-bold text-white mb-8">Experience &amp; Academic Presentations</h4>
           <div class="relative pl-10 space-y-8 before:content-[''] before:absolute before:left-[15px] before:top-2 before:bottom-2 before:w-[1.5px] before:bg-slate-800">
             <div class="relative">
               <span class="absolute -left-10 top-0.5 w-8 h-8 rounded-full bg-slate-900 border border-slate-700 text-xs font-bold text-white flex items-center justify-center">1</span>
@@ -202,7 +243,7 @@
                   <p class="text-sm font-semibold text-slate-200 mt-0.5">Pemakalah Karya Ilmiah (Paper #76)</p>
                   <p class="text-xs text-slate-400 mt-1">FTIK UNP Kediri · <span class="text-blue-400">Publikasi Riset ResNet50</span></p>
                 </div>
-                <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300">2026</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300">Jul 2026</span>
               </div>
             </div>
 
@@ -210,11 +251,11 @@
               <span class="absolute -left-10 top-0.5 w-8 h-8 rounded-full bg-slate-900 border border-slate-700 text-xs font-bold text-white flex items-center justify-center">2</span>
               <div class="flex flex-wrap items-start justify-between gap-2">
                 <div>
-                  <h5 class="font-bold text-white text-base">Kelompok Penyelenggara Pemungutan Suara (KPPS)</h5>
-                  <p class="text-sm font-semibold text-slate-200 mt-0.5">Anggota KPPS – Pemilu Presiden & Pilkada Bupati 2024</p>
-                  <p class="text-xs text-slate-400 mt-1">Desa Srikaton, Kec. Papar, Kab. Kediri · <span class="text-slate-300">Penugasan Resmi</span></p>
+                  <h5 class="font-bold text-white text-base">Seminar Nasional Teknologi &amp; Sains V (STAINS V)</h5>
+                  <p class="text-sm font-semibold text-slate-200 mt-0.5">Pemakalah Seminar Nasional</p>
+                  <p class="text-xs text-slate-400 mt-1">Prodi Teknik Informatika FTIK UNP Kediri · <span class="text-blue-400">Presentasi Riset AI</span></p>
                 </div>
-                <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300">2024</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300">Jan 2026</span>
               </div>
             </div>
 
@@ -222,9 +263,9 @@
               <span class="absolute -left-10 top-0.5 w-8 h-8 rounded-full bg-slate-900 border border-slate-700 text-xs font-bold text-white flex items-center justify-center">3</span>
               <div class="flex flex-wrap items-start justify-between gap-2">
                 <div>
-                  <h5 class="font-bold text-white text-base">Petugas Pemutakhiran Data Pemilih (Pantarlih)</h5>
-                  <p class="text-sm font-semibold text-slate-200 mt-0.5">Petugas Pantarlih – Pemilu Presiden & Pilkada Bupati 2024</p>
-                  <p class="text-xs text-slate-400 mt-1">Desa Srikaton, Kec. Papar, Kab. Kediri · <span class="text-slate-300">Verifikasi & Coklit Data</span></p>
+                  <h5 class="font-bold text-white text-base">KPPS &amp; Petugas Pantarlih Pemilu 2024</h5>
+                  <p class="text-sm font-semibold text-slate-200 mt-0.5">Pemilu Presiden &amp; Pilkada Bupati 2024</p>
+                  <p class="text-xs text-slate-400 mt-1">Desa Srikaton, Kec. Papar, Kab. Kediri · <span class="text-slate-300">Verifikasi Data &amp; Penyelenggaraan</span></p>
                 </div>
                 <span class="text-xs font-medium px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800 text-slate-300">2024</span>
               </div>
@@ -235,43 +276,43 @@
 
       <!-- 3 Interactive Folder Cards -->
       <div class="mt-24 grid grid-cols-1 md:grid-cols-3 gap-8">
-        <!-- Folder 1: Projects -->
+        <!-- Folder 1: Projects (4) -->
         <button onclick="openPortfolioTab('projects')" class="folder-card group relative pt-14 text-left focus:outline-none">
           <img src="skripsi-5.png" onerror="this.style.display='none'" alt="Preview Skripsi"
                class="doc-left absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
-          <img src="Training & Validation Accuracy-Resnet50.png" onerror="this.style.display='none'" alt="Preview ResNet50"
-               class="doc-right absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
-          <div class="relative z-10 rounded-2xl bg-gradient-to-b from-slate-800/95 to-slate-900/95 border border-white/10 p-6 shadow-2xl backdrop-blur-md group-hover:border-blue-500/40 transition">
-            <div class="w-20 h-3 rounded-t-lg bg-slate-700/80 -mt-9 mb-5"></div>
-            <div class="flex items-end justify-between">
-              <div>
-                <p class="text-3xl font-extrabold text-white">2</p>
-                <p class="text-sm font-medium text-slate-300 mt-0.5">Projects</p>
-              </div>
-              <span class="w-9 h-9 rounded-full bg-white/5 group-hover:bg-blue-600 text-slate-300 group-hover:text-white flex items-center justify-center text-xs font-bold transition">•••</span>
-            </div>
-          </div>
-        </button>
-
-        <!-- Folder 2: Certificates -->
-        <button onclick="openPortfolioTab('certificates')" class="folder-card group relative pt-14 text-left focus:outline-none">
-          <img src="hasil analisis resnet50.png" onerror="this.style.display='none'" alt="Preview INOTEK"
-               class="doc-left absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
-          <img src="skripsi-2.png" onerror="this.style.display='none'" alt="Preview Sistem"
+          <img src="arduino-2-monitoring tandon air.jpeg" onerror="this.style.display='none'" alt="Preview Arduino"
                class="doc-right absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
           <div class="relative z-10 rounded-2xl bg-gradient-to-b from-slate-800/95 to-slate-900/95 border border-white/10 p-6 shadow-2xl backdrop-blur-md group-hover:border-blue-500/40 transition">
             <div class="w-20 h-3 rounded-t-lg bg-slate-700/80 -mt-9 mb-5"></div>
             <div class="flex items-end justify-between">
               <div>
                 <p class="text-3xl font-extrabold text-white">4</p>
-                <p class="text-sm font-medium text-slate-300 mt-0.5">Certificates & Training</p>
+                <p class="text-sm font-medium text-slate-300 mt-0.5">Projects (Web, AI &amp; Arduino)</p>
               </div>
               <span class="w-9 h-9 rounded-full bg-white/5 group-hover:bg-blue-600 text-slate-300 group-hover:text-white flex items-center justify-center text-xs font-bold transition">•••</span>
             </div>
           </div>
         </button>
 
-        <!-- Folder 3: Publications -->
+        <!-- Folder 2: Certificates (6) -->
+        <button onclick="openPortfolioTab('certificates')" class="folder-card group relative pt-14 text-left focus:outline-none">
+          <img src="sertifikat-6.jpeg" onerror="this.style.display='none'" alt="Sertifikat INOTEK"
+               class="doc-left absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
+          <img src="sertifikat-1.jpeg" onerror="this.style.display='none'" alt="Sertifikat Microsoft Office"
+               class="doc-right absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
+          <div class="relative z-10 rounded-2xl bg-gradient-to-b from-slate-800/95 to-slate-900/95 border border-white/10 p-6 shadow-2xl backdrop-blur-md group-hover:border-blue-500/40 transition">
+            <div class="w-20 h-3 rounded-t-lg bg-slate-700/80 -mt-9 mb-5"></div>
+            <div class="flex items-end justify-between">
+              <div>
+                <p class="text-3xl font-extrabold text-white">6</p>
+                <p class="text-sm font-medium text-slate-300 mt-0.5">Certificates</p>
+              </div>
+              <span class="w-9 h-9 rounded-full bg-white/5 group-hover:bg-blue-600 text-slate-300 group-hover:text-white flex items-center justify-center text-xs font-bold transition">•••</span>
+            </div>
+          </div>
+        </button>
+
+        <!-- Folder 3: Publications (1) -->
         <button onclick="openPortfolioTab('publications')" class="folder-card group relative pt-14 text-left focus:outline-none">
           <img src="confusion matrix - Resnet50.png" onerror="this.style.display='none'" alt="Confusion Matrix"
                class="doc-left absolute left-1/2 top-4 w-36 h-24 object-cover rounded-lg border border-white/20 shadow-xl z-0" />
@@ -282,7 +323,7 @@
             <div class="flex items-end justify-between">
               <div>
                 <p class="text-3xl font-extrabold text-white">1</p>
-                <p class="text-sm font-medium text-slate-300 mt-0.5">Publication</p>
+                <p class="text-sm font-medium text-slate-300 mt-0.5">Scientific Publication</p>
               </div>
               <span class="w-9 h-9 rounded-full bg-white/5 group-hover:bg-blue-600 text-slate-300 group-hover:text-white flex items-center justify-center text-xs font-bold transition">•••</span>
             </div>
@@ -304,11 +345,11 @@
         <div class="inline-flex items-center p-1.5 rounded-2xl bg-white border border-slate-200 shadow-sm">
           <button onclick="switchTab('projects')" id="tab-projects"
                   class="tab-btn flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition bg-blue-600 text-white shadow">
-            <span>&lt;/&gt; Projects</span>
+            <span>&lt;/&gt; Projects (4)</span>
           </button>
           <button onclick="switchTab('certificates')" id="tab-certificates"
                   class="tab-btn flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition text-slate-600 hover:text-slate-900">
-            <span>Certificates</span>
+            <span>Certificates (6)</span>
           </button>
           <button onclick="switchTab('publications')" id="tab-publications"
                   class="tab-btn flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition text-slate-600 hover:text-slate-900">
@@ -317,7 +358,7 @@
         </div>
       </div>
 
-      <!-- TAB 1: PROJECTS -->
+      <!-- TAB 1: PROJECTS (4 PROJECTS) -->
       <div id="panel-projects" class="tab-panel mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
         <!-- Project 1: Skripsi MobileNetV2 -->
         <article class="bg-white rounded-2xl border border-slate-200/90 shadow-md hover:shadow-xl transition overflow-hidden flex flex-col">
@@ -331,7 +372,7 @@
               <div class="flex flex-wrap gap-1.5 mb-3">
                 <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-blue-50 text-blue-700">MobileNetV2</span>
                 <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-slate-100 text-slate-700">OpenCV</span>
-                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-slate-100 text-slate-700">Python & PHP</span>
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-slate-100 text-slate-700">Python &amp; PHP</span>
               </div>
               <h3 class="text-lg font-extrabold text-slate-900 leading-snug">
                 Sistem Cerdas Deteksi Varietas Mangga Multi-Objek Berbasis Web
@@ -343,7 +384,7 @@
             <div class="mt-6 flex items-center justify-between pt-4 border-t border-slate-100">
               <button onclick="openModal('modal-skripsi')"
                       class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">
-                <span>Details & Screenshots (5)</span>
+                <span>Details &amp; Screenshots (5)</span>
                 <span>›</span>
               </button>
               <a href="https://github.com/mohamadfajaralaudin/deteksi-varietas-mangga-mobilenetv2" target="_blank"
@@ -378,7 +419,7 @@
             <div class="mt-6 flex items-center justify-between pt-4 border-t border-slate-100">
               <button onclick="openModal('modal-resnet')"
                       class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">
-                <span>Details & Metrics (4)</span>
+                <span>Details &amp; Metrics (4)</span>
                 <span>›</span>
               </button>
               <a href="https://github.com/mohamadfajaralaudin/klasifikasi-mangga-resnet50" target="_blank"
@@ -388,55 +429,173 @@
             </div>
           </div>
         </article>
+
+        <!-- Project 3: Arduino Water Tank Monitoring System -->
+        <article class="bg-white rounded-2xl border border-slate-200/90 shadow-md hover:shadow-xl transition overflow-hidden flex flex-col">
+          <div class="h-60 bg-slate-100 overflow-hidden border-b border-slate-100">
+            <img src="arduino-2-monitoring tandon air.jpeg"
+                 alt="Real-Time Water Tank Level & Environmental Monitoring System"
+                 class="w-full h-full object-cover object-center hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-emerald-50 text-emerald-700">24/7 Proven (&gt;1 Tahun)</span>
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-blue-50 text-blue-700">Arduino Uno</span>
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-slate-100 text-slate-700">HC-SR04 · DHT11</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-900 leading-snug">
+                Real-Time Water Tank Level &amp; Environmental Monitoring System
+              </h3>
+              <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+                Sistem pemantauan level air tandon berbasis Arduino Uno dengan algoritma <em>non-blocking</em> <code>millis()</code> dan <em>2-second anti-ripple debounce</em> (teruji operasional 24/7 &gt;1 tahun), serta rancangan <em>upgrade</em> v2.0 berbasis sensor ultrasonik HC-SR04 dan DHT11.
+              </p>
+            </div>
+            <div class="mt-6 flex items-center justify-between pt-4 border-t border-slate-100">
+              <button onclick="openModal('modal-arduino-tandon')"
+                      class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">
+                <span>Architecture &amp; Code</span>
+                <span>›</span>
+              </button>
+              <span class="text-xs font-semibold text-slate-500">Embedded System</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: Arduino Room Temperature & Humidity Prototype -->
+        <article class="bg-white rounded-2xl border border-slate-200/90 shadow-md hover:shadow-xl transition overflow-hidden flex flex-col">
+          <div class="h-60 bg-slate-100 overflow-hidden border-b border-slate-100">
+            <img src="arduino-1-monitoring suhu ruangan.jpeg"
+                 alt="Prototipe Monitoring Suhu & Kelembaban Ruangan"
+                 class="w-full h-full object-cover object-center hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-blue-50 text-blue-700">Arduino Uno R3</span>
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-slate-100 text-slate-700">Sensor DHT11</span>
+                <span class="px-2.5 py-0.5 text-[11px] font-semibold rounded-full bg-slate-100 text-slate-700">Serial Telemetry</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-900 leading-snug">
+                Prototipe Sistem Monitoring Suhu &amp; Kelembaban Ruangan
+              </h3>
+              <p class="text-sm text-slate-600 mt-2.5 leading-relaxed">
+                Eksperimen akuisisi data sensor lingkungan menggunakan mikrokontroler Arduino Uno R3 dan modul sensor suhu-kelembaban digital DHT11 pada <em>breadboard</em> untuk pembacaan kondisi termal ruangan secara langsung.
+              </p>
+            </div>
+            <div class="mt-6 flex items-center justify-between pt-4 border-t border-slate-100">
+              <button onclick="openModal('modal-arduino-suhu')"
+                      class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">
+                <span>Hardware Details</span>
+                <span>›</span>
+              </button>
+              <span class="text-xs font-semibold text-slate-500">Prototyping</span>
+            </div>
+          </div>
+        </article>
       </div>
 
-      <!-- TAB 2: CERTIFICATES & TRAINING -->
-      <div id="panel-certificates" class="tab-panel hidden mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-5 flex flex-col justify-between">
-          <div>
-            <span class="inline-block px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">2026 · FTIK UNP Kediri</span>
-            <h4 class="font-extrabold text-base text-slate-900 mt-3">Pemakalah Seminar Nasional INOTEK ke-X</h4>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">Presenter karya ilmiah Paper #76 mengenai analisis kinerja arsitektur ResNet50 untuk klasifikasi citra digital.</p>
+      <!-- TAB 2: CERTIFICATES (6 CERTIFICATES) -->
+      <div id="panel-certificates" class="tab-panel hidden mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Cert 1: Pemakalah INOTEK 2026 (sertifikat-6.jpeg) -->
+        <div onclick="openLightbox('sertifikat-6.jpeg', 'Pemakalah Seminar Nasional INOTEK ke-X Tahun 2026 – Paper #76 (FTIK UNP Kediri)')"
+             class="group cursor-pointer bg-white rounded-2xl border border-slate-200 shadow-md hover:shadow-xl transition overflow-hidden flex flex-col">
+          <div class="h-48 bg-slate-100 overflow-hidden border-b border-slate-100">
+            <img src="sertifikat-6.jpeg" alt="Sertifikat Pemakalah INOTEK 2026"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
           </div>
-          <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between">
-            <span class="text-[11px] font-semibold text-slate-500">Paper #76</span>
-            <span class="text-[11px] font-bold text-emerald-600">Verified</span>
-          </div>
-        </div>
-
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-5 flex flex-col justify-between">
-          <div>
-            <span class="inline-block px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">Nov 2025 · Trust Training Partners</span>
-            <h4 class="font-extrabold text-base text-slate-900 mt-3">Applied Microsoft Office (ACTION)</h4>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">Sertifikasi kompetensi penggunaan Microsoft Word, Microsoft Excel, dan Microsoft PowerPoint untuk administrasi dan pengolahan data.</p>
-          </div>
-          <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between">
-            <span class="text-[11px] font-semibold text-slate-500">Office Productivity</span>
-            <span class="text-[11px] font-bold text-emerald-600">Certified</span>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">08 Juli 2026 · FTIK UNP Kediri</span>
+              <h4 class="font-extrabold text-base text-slate-900 mt-2">Pemakalah Seminar Nasional INOTEK ke-X</h4>
+              <p class="text-xs text-slate-600 mt-1.5">Paper #76: Analisis Kinerja Arsitektur ResNet50 untuk Klasifikasi Varietas Mangga Berbasis Citra Digital.</p>
+            </div>
+            <p class="text-[11px] font-bold text-blue-600 mt-4">Klik untuk melihat sertifikat ↗</p>
           </div>
         </div>
 
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-5 flex flex-col justify-between">
-          <div>
-            <span class="inline-block px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">Jun 2024 · UNP Kediri</span>
-            <h4 class="font-extrabold text-base text-slate-900 mt-3">Seminar Nasional K3 Industri</h4>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">Manajemen Budaya Keselamatan dan Kesehatan Kerja (K3) untuk Optimalisasi Kinerja dan Produktivitas Masyarakat Industri.</p>
+        <!-- Cert 2: Pemakalah STAINS V 2026 (sertifikat-7.jpeg) -->
+        <div onclick="openLightbox('sertifikat-7.jpeg', 'Pemakalah Seminar Nasional Teknologi & Sains V (STAINS V 2026) – FTIK UNP Kediri')"
+             class="group cursor-pointer bg-white rounded-2xl border border-slate-200 shadow-md hover:shadow-xl transition overflow-hidden flex flex-col">
+          <div class="h-48 bg-slate-100 overflow-hidden border-b border-slate-100">
+            <img src="sertifikat-7.jpeg" alt="Sertifikat Pemakalah STAINS V 2026"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
           </div>
-          <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between">
-            <span class="text-[11px] font-semibold text-slate-500">Industrial Safety</span>
-            <span class="text-[11px] font-bold text-emerald-600">Completed</span>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">24 Januari 2026 · FTIK UNP Kediri</span>
+              <h4 class="font-extrabold text-base text-slate-900 mt-2">Pemakalah Seminar Nasional STAINS V 2026</h4>
+              <p class="text-xs text-slate-600 mt-1.5">Sinergi Inovasi Digital dan Etika Kecerdasan Buatan untuk Pembangunan Berdampak dan Berdaya Saing.</p>
+            </div>
+            <p class="text-[11px] font-bold text-blue-600 mt-4">Klik untuk melihat sertifikat ↗</p>
           </div>
         </div>
 
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-5 flex flex-col justify-between">
-          <div>
-            <span class="inline-block px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">Des 2024 · UNP Kediri</span>
-            <h4 class="font-extrabold text-base text-slate-900 mt-3">Kuliah Tamu Machine Learning</h4>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">Pelatihan dan wawasan penerapan algoritma Machine Learning dalam pengolahan data dan sistem cerdas di era digital.</p>
+        <!-- Cert 3: Applied Microsoft Office (sertifikat-1.jpeg) -->
+        <div onclick="openLightbox('sertifikat-1.jpeg', 'Certificate of Achievement: Applied Microsoft Office (ACTION) – Trust Training Partners (Nov 2025)')"
+             class="group cursor-pointer bg-white rounded-2xl border border-slate-200 shadow-md hover:shadow-xl transition overflow-hidden flex flex-col">
+          <div class="h-48 bg-slate-100 overflow-hidden border-b border-slate-100">
+            <img src="sertifikat-1.jpeg" alt="Sertifikat Applied Microsoft Office"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
           </div>
-          <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between">
-            <span class="text-[11px] font-semibold text-slate-500">AI & Data</span>
-            <span class="text-[11px] font-bold text-emerald-600">Completed</span>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">25 Nov 2025 · Trust Training Partners</span>
+              <h4 class="font-extrabold text-base text-slate-900 mt-2">Applied Microsoft Office (ACTION)</h4>
+              <p class="text-xs text-slate-600 mt-1.5">Sertifikasi kompetensi Microsoft Word, Excel, dan PowerPoint untuk administrasi dan analisis data.</p>
+            </div>
+            <p class="text-[11px] font-bold text-blue-600 mt-4">Klik untuk melihat sertifikat ↗</p>
+          </div>
+        </div>
+
+        <!-- Cert 4: Webinar Nasional Deep Learning (sertifikat-3.jpeg) -->
+        <div onclick="openLightbox('sertifikat-3.jpeg', 'Webinar Nasional Mengenal Pendekatan Pembelajaran Deep Learning – Diklat Online (Januari 2025)')"
+             class="group cursor-pointer bg-white rounded-2xl border border-slate-200 shadow-md hover:shadow-xl transition overflow-hidden flex flex-col">
+          <div class="h-48 bg-slate-100 overflow-hidden border-b border-slate-100">
+            <img src="sertifikat-3.jpeg" alt="Sertifikat Deep Learning"
+                 class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">15 Januari 2025 · Diklat Online (8 JP)</span>
+              <h4 class="font-extrabold text-base text-slate-900 mt-2">Pelatihan Pendekatan Deep Learning</h4>
+              <p class="text-xs text-slate-600 mt-1.5">Konsep dasar, studi kasus implementasi, serta peluang penerapan Deep Learning (Predikat Evaluasi: BAIK).</p>
+            </div>
+            <p class="text-[11px] font-bold text-blue-600 mt-4">Klik untuk melihat sertifikat ↗</p>
+          </div>
+        </div>
+
+        <!-- Cert 5: Kuliah Tamu Machine Learning (sertifikat-5.jpeg) -->
+        <div onclick="openLightbox('sertifikat-5.jpeg', 'Kuliah Tamu Penerapan Machine Learning di Era Digital – FTIK UNP Kediri (Desember 2024)')"
+             class="group cursor-pointer bg-white rounded-2xl border border-slate-200 shadow-md hover:shadow-xl transition overflow-hidden flex flex-col">
+          <div class="h-48 bg-slate-100 overflow-hidden border-b border-slate-100">
+            <img src="sertifikat-5.jpeg" alt="Sertifikat Kuliah Tamu Machine Learning"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">18 Desember 2024 · FTIK UNP Kediri</span>
+              <h4 class="font-extrabold text-base text-slate-900 mt-2">Kuliah Tamu Machine Learning</h4>
+              <p class="text-xs text-slate-600 mt-1.5">Penerapan Machine Learning di Era Digital bersama APTIKOM Provinsi Jawa Timur &amp; FTIK UNP Kediri.</p>
+            </div>
+            <p class="text-[11px] font-bold text-blue-600 mt-4">Klik untuk melihat sertifikat ↗</p>
+          </div>
+        </div>
+
+        <!-- Cert 6: Seminar Nasional K3 Industri (sertifikat-4.jpeg) -->
+        <div onclick="openLightbox('sertifikat-4.jpeg', 'Seminar Nasional K3: Manajemen Budaya K3 untuk Optimalisasi Kinerja dan Produktivitas Masyarakat Industri (Juni 2024)')"
+             class="group cursor-pointer bg-white rounded-2xl border border-slate-200 shadow-md hover:shadow-xl transition overflow-hidden flex flex-col">
+          <div class="h-48 bg-slate-100 overflow-hidden border-b border-slate-100">
+            <img src="sertifikat-4.jpeg" alt="Sertifikat Seminar Nasional K3"
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold">08 Juni 2024 · UNP Kediri</span>
+              <h4 class="font-extrabold text-base text-slate-900 mt-2">Seminar Nasional K3 Industri</h4>
+              <p class="text-xs text-slate-600 mt-1.5">Manajemen Budaya Keselamatan dan Kesehatan Kerja (K3) untuk Optimalisasi Kinerja &amp; Produktivitas Industri.</p>
+            </div>
+            <p class="text-[11px] font-bold text-blue-600 mt-4">Klik untuk melihat sertifikat ↗</p>
           </div>
         </div>
       </div>
@@ -552,16 +711,17 @@
         </div>
       </div>
 
-      <!-- Right Column: Technical Stack & Work Readiness -->
+      <!-- Right Column: Keterampilan Teknis (Ringkas) + Keterampilan Pendukung + Kualifikasi -->
       <div class="lg:col-span-7 space-y-6">
+        <!-- Keterampilan Teknis (Ringkas & Fokus) -->
         <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-8">
           <h3 class="text-xl font-extrabold text-slate-900">Keterampilan Teknis</h3>
-          <p class="text-sm text-slate-500 mt-1">Teknologi dan perangkat lunak yang digunakan dalam proyek akademik dan pengembangan sistem.</p>
+          <p class="text-sm text-slate-500 mt-1">Teknologi inti yang digunakan dalam pengerjaan skripsi, penelitian, dan proyek perangkat keras.</p>
 
-          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
-              <p class="text-xs font-bold uppercase tracking-wider text-blue-600">Bahasa Pemrograman & Database</p>
-              <div class="mt-3 flex flex-wrap gap-2">
+              <p class="text-xs font-bold uppercase tracking-wider text-blue-600">Pemrograman &amp; Database</p>
+              <div class="mt-2.5 flex flex-wrap gap-2">
                 <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">Python</span>
                 <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">PHP</span>
                 <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">MySQL</span>
@@ -569,35 +729,31 @@
             </div>
 
             <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
-              <p class="text-xs font-bold uppercase tracking-wider text-blue-600">Machine Learning & Computer Vision</p>
-              <div class="mt-3 flex flex-wrap gap-2">
+              <p class="text-xs font-bold uppercase tracking-wider text-blue-600">AI, Computer Vision &amp; Tools</p>
+              <div class="mt-2.5 flex flex-wrap gap-2">
                 <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">TensorFlow / Keras</span>
                 <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">OpenCV</span>
-                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">MobileNetV2</span>
-                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">ResNet50</span>
-              </div>
-            </div>
-
-            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
-              <p class="text-xs font-bold uppercase tracking-wider text-blue-600">Web & Mikrokontroler</p>
-              <div class="mt-3 flex flex-wrap gap-2">
-                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">HTML5 & CSS3</span>
-                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">Bootstrap</span>
                 <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">Arduino IDE</span>
+                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">Microsoft Office</span>
               </div>
             </div>
+          </div>
 
-            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
-              <p class="text-xs font-bold uppercase tracking-wider text-blue-600">Produktivitas & Dokumentasi</p>
-              <div class="mt-3 flex flex-wrap gap-2">
-                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">Microsoft Word</span>
-                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">Microsoft Excel</span>
-                <span class="px-3 py-1 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-800">PowerPoint</span>
-              </div>
+          <!-- Keterampilan Pendukung (Soft Skills) -->
+          <div class="mt-6 pt-6 border-t border-slate-100">
+            <h4 class="text-base font-extrabold text-slate-900">Keterampilan Pendukung</h4>
+            <p class="text-xs text-slate-500 mt-0.5">Kompetensi kerja yang diasah melalui riset, pengembangan sistem, dan penugasan lapangan.</p>
+            <div class="mt-3.5 flex flex-wrap gap-2">
+              <span class="px-3.5 py-1.5 rounded-xl bg-blue-50 border border-blue-100 text-xs font-bold text-blue-800">Problem Solving</span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-blue-50 border border-blue-100 text-xs font-bold text-blue-800">Teamwork (Kerja Sama Tim)</span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-blue-50 border border-blue-100 text-xs font-bold text-blue-800">Attention to Detail (Ketelitian)</span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-blue-50 border border-blue-100 text-xs font-bold text-blue-800">Communication</span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-blue-50 border border-blue-100 text-xs font-bold text-blue-800">Adaptability</span>
             </div>
           </div>
         </div>
 
+        <!-- Ringkasan Kualifikasi -->
         <div class="bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-8">
           <div class="flex items-center justify-between flex-wrap gap-2">
             <h3 class="text-xl font-extrabold text-slate-900">Ringkasan Kualifikasi</h3>
@@ -613,7 +769,7 @@
             </li>
             <li class="flex items-start gap-2.5">
               <span class="text-blue-600 font-bold">✓</span>
-              <span><strong>Rekam Jejak Akademik:</strong> Pemakalah Seminar Nasional INOTEK 2026 (Paper #76) dan pengembang aplikasi web deteksi multi-objek berbasis MobileNetV2.</span>
+              <span><strong>Rekam Jejak Akademik &amp; Teknis:</strong> Pemakalah Seminar Nasional INOTEK 2026 &amp; STAINS V 2026, pengembang sistem Computer Vision MobileNetV2, serta sistem mikrokontroler Arduino Uno.</span>
             </li>
             <li class="flex items-start gap-2.5">
               <span class="text-blue-600 font-bold">✓</span>
@@ -630,8 +786,8 @@
     </footer>
   </section>
 
-  <!-- MODAL DETAIL: SKRIPSI MOBILENETV2 (5 GAMBAR) -->
-  <div id="modal-skripsi" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+  <!-- MODAL 1: SKRIPSI MOBILENETV2 (5 GAMBAR) -->
+  <div id="modal-skripsi" onclick="if(event.target===this) closeModal('modal-skripsi')" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
     <div class="bg-white text-slate-900 rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl">
       <div class="flex items-start justify-between gap-4">
         <h3 class="text-xl font-extrabold">Sistem Cerdas Deteksi Varietas Mangga Multi-Objek Berbasis Web</h3>
@@ -662,8 +818,8 @@
     </div>
   </div>
 
-  <!-- MODAL DETAIL: PENELITIAN RESNET50 (4 GAMBAR) -->
-  <div id="modal-resnet" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+  <!-- MODAL 2: PENELITIAN RESNET50 (4 GAMBAR) -->
+  <div id="modal-resnet" onclick="if(event.target===this) closeModal('modal-resnet')" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
     <div class="bg-white text-slate-900 rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl">
       <div class="flex items-start justify-between gap-4">
         <h3 class="text-xl font-extrabold">Analisis Kinerja Arsitektur ResNet50 untuk Klasifikasi Varietas Mangga</h3>
@@ -691,6 +847,159 @@
           Buka Kode di GitHub ↗
         </a>
       </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: ARDUINO WATER TANK MONITORING SYSTEM -->
+  <div id="modal-arduino-tandon" onclick="if(event.target===this) closeModal('modal-arduino-tandon')" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+    <div class="bg-white text-slate-900 rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold mb-1">Production-Proven &gt;1 Tahun</span>
+          <h3 class="text-xl font-extrabold">Real-Time Water Tank Level &amp; Environmental Monitoring System</h3>
+        </div>
+        <button onclick="closeModal('modal-arduino-tandon')" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 font-bold text-slate-700">✕</button>
+      </div>
+
+      <div class="mt-4 grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+        <div class="md:col-span-5">
+          <img src="arduino-2-monitoring tandon air.jpeg" alt="Rangkaian Arduino Monitoring Tandon Air"
+               class="rounded-xl border border-slate-200 w-full h-64 object-cover" />
+        </div>
+        <div class="md:col-span-7 space-y-2.5 text-sm text-slate-700 leading-relaxed">
+          <p>Sistem pemantauan level tandon air berbasis <strong>Arduino Uno R3</strong> untuk mencegah risiko pompa menyala tanpa air (<em>dry-run</em>) maupun air meluap.</p>
+          <ul class="list-disc pl-5 space-y-1.5">
+            <li><strong>Versi 1.0 (Teruji &gt;1 Tahun 24/7):</strong> Menggunakan <em>float switch</em> (<code>INPUT_PULLUP</code>), arsitektur <em>non-blocking</em> <code>millis()</code> (aman dari <em>timer overflow</em> 49,7 hari), serta algoritma <strong>2-Second Anti-Ripple Debounce</strong> agar riak air tidak memicu alarm palsu.</li>
+            <li><strong>Versi 2.0 (Upgrade Multi-Sensor):</strong> Integrasi sensor ultrasonik <strong>HC-SR04</strong> (persentase volume 0–100%), sensor <strong>DHT11</strong> untuk memantau suhu/kelembaban rongga tangki, serta mitigasi kondensasi dengan <em>sealant</em> dan resistor <em>pull-up</em> 4,7kΩ.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tabel Pinout -->
+      <div class="mt-6">
+        <h4 class="text-sm font-extrabold text-slate-900 mb-2">Spesifikasi Perangkat Keras &amp; Pinout</h4>
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-slate-100 text-slate-700 font-bold">
+              <tr>
+                <th class="px-3 py-2.5">Komponen</th>
+                <th class="px-3 py-2.5">Tipe / Model</th>
+                <th class="px-3 py-2.5">Pin Arduino</th>
+                <th class="px-3 py-2.5">Fungsi Utama</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-slate-700">
+              <tr><td class="px-3 py-2 font-semibold">Mikrokontroler</td><td class="px-3 py-2">Arduino Uno R3 (ATmega328P)</td><td class="px-3 py-2">—</td><td class="px-3 py-2">Unit pemroses utama</td></tr>
+              <tr><td class="px-3 py-2 font-semibold">Sensor Batas (v1.0)</td><td class="px-3 py-2">Mechanical Float Switch</td><td class="px-3 py-2"><code>D2</code> &amp; <code>GND</code></td><td class="px-3 py-2">Deteksi batas kritis &amp; redundansi mekanis</td></tr>
+              <tr><td class="px-3 py-2 font-semibold">Sensor Level (v2.0)</td><td class="px-3 py-2">Ultrasonic HC-SR04</td><td class="px-3 py-2"><code>D4</code> (Trig), <code>D5</code> (Echo)</td><td class="px-3 py-2">Mengukur tinggi permukaan air (0–100%)</td></tr>
+              <tr><td class="px-3 py-2 font-semibold">Sensor Suhu (v2.0)</td><td class="px-3 py-2">DHT11 Temp &amp; Humidity</td><td class="px-3 py-2"><code>D3</code></td><td class="px-3 py-2">Memantau suhu (°C) &amp; kelembaban (%) rongga</td></tr>
+              <tr><td class="px-3 py-2 font-semibold">Aktuator &amp; Indikator</td><td class="px-3 py-2">Active Piezo Buzzer &amp; LED</td><td class="px-3 py-2"><code>D8</code> &amp; <code>D13</code></td><td class="px-3 py-2">Alarm suara 5 detik &amp; indikator status visual</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Firmware C++ -->
+      <div class="mt-6">
+        <h4 class="text-sm font-extrabold text-slate-900 mb-2">Firmware v1.0 (C++ — Teruji di Lapangan)</h4>
+        <pre class="bg-slate-900 text-slate-100 text-xs p-4 rounded-xl overflow-x-auto leading-relaxed"><code>#define SWITCH 2
+#define LED 13
+#define BUZZER 8
+
+unsigned long startWaktu = 0;
+unsigned long previousMillis = 0;
+unsigned long lastDebounceTime = 0;
+
+const unsigned long interval = 150;
+const unsigned long durasiBuzzer = 5000;
+const unsigned long debounceDelay = 2000;
+
+bool buzzerAktif = false;
+bool ledState = LOW;
+int kondisiSebelumnya = HIGH;
+int kondisiStabil = HIGH;
+
+void setup() {
+  pinMode(SWITCH, INPUT_PULLUP);
+  pinMode(LED, OUTPUT);
+  pinMode(BUZZER, OUTPUT);
+  Serial.begin(9600);
+}
+
+void loop() {
+  int baca = digitalRead(SWITCH);
+  unsigned long currentMillis = millis();
+
+  // Software Debounce (2 Detik untuk meredam riak air)
+  if (baca != kondisiStabil) {
+    lastDebounceTime = currentMillis;
+  }
+
+  if ((currentMillis - lastDebounceTime) &gt; debounceDelay) {
+    if (baca != kondisiSebelumnya) {
+      kondisiSebelumnya = baca;
+      buzzerAktif = true;
+      startWaktu = currentMillis;
+    }
+  }
+
+  kondisiStabil = baca;
+  int kondisi = kondisiSebelumnya;
+
+  if (kondisi == HIGH) {
+    digitalWrite(LED, HIGH);
+    if (buzzerAktif &amp;&amp; (currentMillis - startWaktu &lt;= durasiBuzzer)) {
+      digitalWrite(BUZZER, HIGH);
+    } else {
+      digitalWrite(BUZZER, LOW);
+      buzzerAktif = false;
+    }
+  } else {
+    if (currentMillis - previousMillis &gt;= interval) {
+      previousMillis = currentMillis;
+      ledState = !ledState;
+      digitalWrite(LED, ledState);
+    }
+    if (buzzerAktif &amp;&amp; (currentMillis - startWaktu &lt;= durasiBuzzer)) {
+      digitalWrite(BUZZER, ledState);
+    } else {
+      digitalWrite(BUZZER, LOW);
+      buzzerAktif = false;
+    }
+  }
+}</code></pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: ARDUINO ROOM TEMPERATURE PROTOTYPE -->
+  <div id="modal-arduino-suhu" onclick="if(event.target===this) closeModal('modal-arduino-suhu')" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4">
+    <div class="bg-white text-slate-900 rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <h3 class="text-xl font-extrabold">Prototipe Sistem Monitoring Suhu &amp; Kelembaban Ruangan</h3>
+        <button onclick="closeModal('modal-arduino-suhu')" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 font-bold text-slate-700">✕</button>
+      </div>
+      <div class="mt-4">
+        <img src="arduino-1-monitoring suhu ruangan.jpeg" alt="Prototipe Monitoring Suhu Ruangan Arduino Uno"
+             class="rounded-xl border border-slate-200 w-full max-h-80 object-contain bg-slate-50" />
+      </div>
+      <div class="mt-5 space-y-3 text-sm text-slate-700 leading-relaxed">
+        <p><strong>Deskripsi Eksperimen:</strong> Rangkaian purwarupa perangkat keras berbasis <strong>Arduino Uno R3</strong> dan sensor digital <strong>DHT11</strong> di atas <em>solderless breadboard</em> untuk membaca perubahan suhu (°C) dan kelembaban relatif (%) ruangan secara <em>real-time</em> melalui komunikasi Serial Monitor.</p>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><strong>Mikrokontroler:</strong> Arduino Uno R3 (ATmega328P).</li>
+          <li><strong>Sensor:</strong> Modul sensor DHT11 (3-pin: VCC 5V, Data Digital, GND).</li>
+          <li><strong>Tujuan:</strong> Pengujian akurasi pembacaan sinyal digital sensor lingkungan sebelum diintegrasikan ke dalam sistem pemantauan yang lebih kompleks.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX MODAL UNTUK FOTO PRIBADI & SERTIFIKAT -->
+  <div id="lightboxModal" onclick="if(event.target===this) closeLightbox()" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/85 backdrop-blur-sm p-4">
+    <div class="relative max-w-4xl w-full bg-slate-900 border border-white/15 rounded-2xl p-4 sm:p-5 shadow-2xl">
+      <button onclick="closeLightbox()" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold flex items-center justify-center">✕</button>
+      <img id="lightboxImg" src="" alt="Preview" class="w-full max-h-[76vh] object-contain rounded-xl mx-auto" />
+      <p id="lightboxCaption" class="text-center text-xs sm:text-sm text-slate-200 font-medium mt-3"></p>
     </div>
   </div>
 
@@ -722,6 +1031,19 @@
       const m = document.getElementById(id);
       m.classList.add('hidden');
       m.classList.remove('flex');
+    }
+
+    function openLightbox(src, caption) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCaption').textContent = caption;
+      const lb = document.getElementById('lightboxModal');
+      lb.classList.remove('hidden');
+      lb.classList.add('flex');
+    }
+    function closeLightbox() {
+      const lb = document.getElementById('lightboxModal');
+      lb.classList.add('hidden');
+      lb.classList.remove('flex');
     }
 
     function sendEmail(e) {
